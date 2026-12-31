@@ -1,8 +1,16 @@
 [package]
-name = "miniray"
+name = "banked"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.105"
+bytes = "1.12.2"
+http-body-util = "0.1.5"
+hyper = {version = "1.13.1", features = ["full"]}
+hyper-util = { version = "0.1.23", features = ["full"] }
 libc = "0.2.192"
 nix = "0.32.0"
+serde = { version = "1.0.23", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version="1.55.1", features = ["full"]}
